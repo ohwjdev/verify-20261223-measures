@@ -405,7 +405,7 @@
                   <measure xml:id="measure-2" n="2" left="rptstart" facs="#zone-1-2">
                      <staff xml:id="mdiv-1-p1-staff-21" n="1">
                         <layer xml:id="wcrpw2c" n="1">
-                           <note xml:id="xa25ub4" dur="4" oct="5" pname="g" stem.dir="down" artic="stacc"/>
+                           <note xml:id="xa25ub4" dur="4" oct="5" pname="b" stem.dir="down" artic="stacc"/>
                            <rest xml:id="zgg3pwp" dur="4" />
                            <note xml:id="a17lafln" dur="4" oct="5" pname="a" stem.dir="down" artic="stacc"/>
                         </layer>
@@ -2243,7 +2243,7 @@
                   <measure xml:id="measure-12" n="1" facs="#zone-2-1">
                      <staff xml:id="section-2-1-p2-staff-1" n="1">
                         <layer xml:id="t1lb6m5v" n="1">
-                           <note xml:id="u1x9p4jj" dots="1" dur="4" oct="6" pname="c" stem.dir="down" accid="n"/>
+                           <note xml:id="u1x9p4jj" dur="4" oct="6" pname="c" stem.dir="down" accid="n"/>
                            <bTrem xml:id="w1s2zfyx" form="meas">
                               <note xml:id="x1n2w0u1" dots="1" dur="4" oct="6" pname="e" stem.dir="down" stem.mod="1slash" />
                            </bTrem>
