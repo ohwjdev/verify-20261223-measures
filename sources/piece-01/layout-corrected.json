@@ -1,0 +1,186 @@
+{
+	"note": "Corrected layout boxes, in the page image's pixel space. The measure zones in score.mei are the measure boxes grown by a margin.",
+	"layoutModel": {
+		"name": "dvorak-ola",
+		"version": "2.0-2025-03-09"
+	},
+	"detected": "2026-12-23",
+	"pages": [
+		{
+			"image": "../img/01.jpg",
+			"measures": [
+				{
+					"ulx": 109,
+					"uly": 197,
+					"lrx": 324,
+					"lry": 3214
+				},
+				{
+					"ulx": 331,
+					"uly": 197,
+					"lrx": 541,
+					"lry": 3214
+				},
+				{
+					"ulx": 553,
+					"uly": 197,
+					"lrx": 740,
+					"lry": 3214
+				},
+				{
+					"ulx": 752,
+					"uly": 197,
+					"lrx": 947,
+					"lry": 3214
+				},
+				{
+					"ulx": 964,
+					"uly": 197,
+					"lrx": 1154,
+					"lry": 3214
+				},
+				{
+					"ulx": 1172,
+					"uly": 197,
+					"lrx": 1361,
+					"lry": 3214
+				},
+				{
+					"ulx": 1375,
+					"uly": 197,
+					"lrx": 1559,
+					"lry": 3214
+				},
+				{
+					"ulx": 1575,
+					"uly": 197,
+					"lrx": 1771,
+					"lry": 3214
+				},
+				{
+					"ulx": 1783,
+					"uly": 197,
+					"lrx": 1977,
+					"lry": 3214
+				},
+				{
+					"ulx": 1993,
+					"uly": 197,
+					"lrx": 2176,
+					"lry": 3214
+				},
+				{
+					"ulx": 2187,
+					"uly": 197,
+					"lrx": 2378,
+					"lry": 3214
+				}
+			],
+			"staves": [],
+			"grandstaves": []
+		},
+		{
+			"image": "../img/02.jpg",
+			"measures": [
+				{
+					"ulx": 259,
+					"uly": 236,
+					"lrx": 571,
+					"lry": 1938
+				},
+				{
+					"ulx": 583,
+					"uly": 236,
+					"lrx": 808,
+					"lry": 1938
+				},
+				{
+					"ulx": 818,
+					"uly": 236,
+					"lrx": 1045,
+					"lry": 1938
+				},
+				{
+					"ulx": 1054,
+					"uly": 236,
+					"lrx": 1262,
+					"lry": 1938
+				},
+				{
+					"ulx": 1271,
+					"uly": 236,
+					"lrx": 1441,
+					"lry": 1938
+				},
+				{
+					"ulx": 1454,
+					"uly": 236,
+					"lrx": 1683,
+					"lry": 1938
+				},
+				{
+					"ulx": 1692,
+					"uly": 236,
+					"lrx": 1895,
+					"lry": 1938
+				},
+				{
+					"ulx": 1904,
+					"uly": 236,
+					"lrx": 2130,
+					"lry": 1938
+				},
+				{
+					"ulx": 2138,
+					"uly": 236,
+					"lrx": 2335,
+					"lry": 1938
+				},
+				{
+					"ulx": 260,
+					"uly": 2153,
+					"lrx": 584,
+					"lry": 3256
+				},
+				{
+					"ulx": 594,
+					"uly": 2153,
+					"lrx": 789,
+					"lry": 3256
+				},
+				{
+					"ulx": 800,
+					"uly": 2153,
+					"lrx": 1088,
+					"lry": 3256
+				},
+				{
+					"ulx": 1099,
+					"uly": 2153,
+					"lrx": 1393,
+					"lry": 3256
+				},
+				{
+					"ulx": 1405,
+					"uly": 2153,
+					"lrx": 1719,
+					"lry": 3256
+				},
+				{
+					"ulx": 1730,
+					"uly": 2153,
+					"lrx": 2038,
+					"lry": 3256
+				},
+				{
+					"ulx": 2044,
+					"uly": 2153,
+					"lrx": 2335,
+					"lry": 3256
+				}
+			],
+			"staves": [],
+			"grandstaves": []
+		}
+	]
+}
