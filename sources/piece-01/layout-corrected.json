@@ -193,14 +193,14 @@
 			]
 		},
 		{
-			"id": "i16",
-			"name": "Posaune",
+			"id": "i17",
+			"name": "Bassposaune",
 			"abbr": "",
 			"grand": false,
 			"parts": [],
 			"staves": [
 				{
-					"id": "i16-1",
+					"id": "i17-1",
 					"parts": []
 				}
 			],
@@ -715,7 +715,7 @@
 					"uly": 1175,
 					"lrx": 2335,
 					"lry": 1233,
-					"staff": "i16-1"
+					"staff": "i17-1"
 				},
 				{
 					"ulx": 260,

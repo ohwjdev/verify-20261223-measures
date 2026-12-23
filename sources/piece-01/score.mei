@@ -73,7 +73,15 @@
                <p xml:id="p-5">Correct the staff layout (P0003)</p>
             </changeDesc>
          </change>
-         <change n="6" isodate="2026-12-23">
+         <change xml:id="change-6" n="6" isodate="2026-12-23">
+            <respStmt xml:id="respStmt-7">
+               <persName xml:id="persName-7" auth="GitHub" codedval="297915765">ohwjdev</persName>
+            </respStmt>
+            <changeDesc xml:id="changeDesc-6">
+               <p xml:id="p-6">Name the staves (P0004)</p>
+            </changeDesc>
+         </change>
+         <change n="7" isodate="2026-12-23">
             <respStmt>
                <persName auth="GitHub" codedval="297915765">ohwjdev</persName>
             </respStmt>
@@ -210,8 +218,8 @@
                            <layerDef xml:id="scoreDef-1-layerDef-16" n="2" label="II"/>
                         </staffDef>
                      </staffGrp>
-                     <staffDef xml:id="i16-staff1" n="11" lines="5" clef.shape="F" clef.line="4" visible="false" meter.count="3" meter.unit="4">
-                        <label xml:id="scoreDef-1-label-17">Posaune</label>
+                     <staffDef xml:id="i17-staff1" n="11" lines="5" clef.shape="F" clef.line="4" visible="false" meter.count="3" meter.unit="4">
+                        <label xml:id="scoreDef-1-label-17">Bassposaune</label>
                         <instrDef xml:id="scoreDef-1-instrDef-11"/>
                      </staffDef>
                      <staffDef xml:id="i7-staff1" n="12" lines="5" clef.shape="F" clef.line="4" meter.count="3" meter.unit="4">
@@ -1071,7 +1079,7 @@
                         </staffDef>
                      </staffGrp>
                      <staffDef xml:id="scoreDef-2-staffDef-11" n="11" lines="5" clef.shape="F" clef.line="4" visible="false" meter.count="3" meter.unit="4">
-                        <label xml:id="scoreDef-2-label-17">Posaune</label>
+                        <label xml:id="scoreDef-2-label-17">Bassposaune</label>
                         <instrDef xml:id="scoreDef-2-instrDef-11"/>
                      </staffDef>
                      <staffDef xml:id="scoreDef-2-staffDef-12" n="12" lines="5" clef.shape="F" clef.line="4" meter.count="3" meter.unit="4">
