@@ -1,3 +1,1 @@
 comment_id,task_id,subtask_id,kind,page,measure_start,measure_end,author_id,timestamp,resolved,parent_id,body,fragment
-38e12b6f,P0003,S0001,fail,2,,,297915765,2026-12-23T10:44:03.827Z,true,,The viola (Br.) in the second system of page 2 has no staff box.,
-301b3868,T0003,S0001,fail,2,,,297915765,2026-12-23T11:13:06.007Z,true,,"Bassoon, first chord: check the lower note.",
