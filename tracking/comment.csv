@@ -1,2 +1,2 @@
 comment_id,task_id,subtask_id,kind,page,measure_start,measure_end,author_id,timestamp,resolved,parent_id,body,fragment
-d1025033,P0003,S0001,fail,2,,,297915765,2026-12-23T11:44:56.119Z,,,The oboe in the first system of page 2 has two staff boxes.,
+d1025033,P0003,S0001,fail,2,,,297915765,2026-12-23T11:44:56.119Z,true,,The oboe in the first system of page 2 has two staff boxes.,
