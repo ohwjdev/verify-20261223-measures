@@ -13,3 +13,4 @@ timestamp,task_id,subtask_id,user_id,action,outcome,detail,command,version,input
 2026-12-23T11:41:11.828Z,P0003,,297915765,submit_encoding,accepted,,campaign.submitOmrLayout,2,"{""task_id"":""P0003"",""staves"":46,""grandstaves"":1,""measures"":27,""systems"":1,""movements"":2}",48
 2026-12-23T11:43:59.108Z,P0003,S0001,297915765,claim_validation,accepted,,campaign.claimValidation,1,"{""task_id"":""P0003"",""subtask_id"":""S0001""}",49
 2026-12-23T11:44:56.119Z,P0003,S0001,297915765,submit_validation,accepted,fail,campaign.submitValidation,2,"{""task_id"":""P0003"",""subtask_id"":""S0001"",""verdict"":""fail""}",50
+2026-12-23T11:45:21.512Z,P0003,,297915765,claim_encoding,accepted,,campaign.claimTask,1,"{""task_id"":""P0003""}",51
