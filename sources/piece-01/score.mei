@@ -3432,7 +3432,7 @@
                      <staff xml:id="section-2-2-p2-staff-6" n="6">
                         <layer xml:id="eort4wf" n="1">
                            <chord xml:id="g1xwp207" dur="4" stem.dir="down" artic="stacc">
-                              <note xml:id="fiuuepd" oct="4" pname="c" />
+                              <note xml:id="fiuuepd" oct="3" pname="b" />
                               <note xml:id="j119qvdd" oct="4" pname="d" />
                            </chord>
                            <chord xml:id="lwi1h91" dur="4" stem.dir="down" artic="stacc">
