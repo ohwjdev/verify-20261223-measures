@@ -2045,8 +2045,8 @@
                      <staff xml:id="mdiv-1-p1-staff-218" n="18">
                         <layer xml:id="k1m32vw3" n="1">
                            <rest xml:id="l1tk0jy5" dur="4" />
-                           <note xml:id="mq8vb6h" dur="4" oct="3" pname="d" stem.dir="down" />
-                           <note xml:id="nmllq6e" dur="4" oct="3" pname="d" stem.dir="down" />
+                           <note xml:id="mq8vb6h" dur="4" oct="4" pname="c" stem.dir="down" />
+                           <note xml:id="nmllq6e" dur="4" oct="4" pname="c" stem.dir="down" />
                         </layer>
                      </staff>
                      <staff xml:id="mdiv-1-p1-staff-219" n="19">
