@@ -7,8 +7,8 @@ P0003,,completed,297915765,2026-12-23T10:45:42.437Z,
 P0003,S0001,completed,,,pass|297915765|2026-12-23T10:47:01.236Z
 P0004,,completed,297915765,2026-12-23T10:50:39.921Z,
 P0004,S0001,completed,,,pass|297915765|2026-12-23T10:55:02.141Z
-P0005,,encoding_required,,,
-P0005,S0001,pending,,,
+P0005,,validation_required,297915765,2026-12-23T10:56:55.867Z,
+P0005,S0001,validation_required,,,
 P0006,,encoding_required,,,
 P0006,S0001,pending,,,
 T0001,,encoding_required,,,
